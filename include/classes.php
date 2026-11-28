@@ -994,7 +994,7 @@ class mf_cache
 			foreach($result as $r)
 			{
 				$post_id_manual = $r->ID;
-				$post_title_manual = $r->post_title;
+				$post_title_manual = esc_attr($r->post_title);
 				$post_type_manual = $r->post_type;
 				$post_modified_manual = $r->post_modified;
 

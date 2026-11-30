@@ -2,36 +2,36 @@
 
 class mf_cache
 {
-	var $post_type = __CLASS__;
-	var $upload_path;
-	var $upload_url;
-	var $clean_url;
-	var $clean_url_orig;
-	var $site_url;
-	var $site_url_clean;
-	var $file_name_xtra = "";
-	var $dir2create = "";
-	var $file_address = "";
-	var $access_log_dir_base;
-	var $setting_cache_access_log = '';
-	var $file_suffix = "";
-	var $errors_style = "";
-	var $upload_path_style;
-	var $upload_url_style;
-	var $errors_script;
-	var $upload_path_script;
-	var $upload_url_script;
-	var $http_host = "";
-	var $request_uri = "";
-	var $file_amount_type;
-	var $file_amount = 0;
-	var $file_amount_first = [];
-	var $file_amount_last = [];
-	var $api_action;
+	public $post_type = __CLASS__;
+	public $upload_path;
+	public $upload_url;
+	public $clean_url;
+	public $clean_url_orig;
+	public $site_url;
+	public $site_url_clean;
+	public $file_name_xtra = "";
+	public $dir2create = "";
+	public $file_address = "";
+	public $access_log_dir_base;
+	public $setting_cache_access_log = '';
+	public $file_suffix = "";
+	public $errors_style = "";
+	public $upload_path_style;
+	public $upload_url_style;
+	public $errors_script;
+	public $upload_path_script;
+	public $upload_url_script;
+	public $http_host = "";
+	public $request_uri = "";
+	public $file_amount_type;
+	public $file_amount = 0;
+	public $file_amount_first = [];
+	public $file_amount_last = [];
+	public $api_action;
 
-	var $default_expires_months = 12;
-	var $file_expires_hours = 48;
-	var $api_expires_minutes = 15;
+	public $default_expires_months = 12;
+	public $file_expires_hours = 48;
+	public $api_expires_minutes = 15;
 
 	function __construct()
 	{

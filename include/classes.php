@@ -1083,9 +1083,7 @@ class mf_cache
 		$json_output['success'] = true;
 		$json_output['html'] = ob_get_clean();
 
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	function api_cache_clear()
@@ -1124,9 +1122,7 @@ class mf_cache
 
 		$json_output['html'] = get_notification();
 
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	function api_cache_clear_all()
@@ -1171,9 +1167,7 @@ class mf_cache
 
 		$json_output['html'] = get_notification();
 
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	function api_cache_test()
@@ -1220,9 +1214,7 @@ class mf_cache
 
 		$json_output['html'] = get_notification();
 
-		header('Content-Type: application/json');
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 
 	function parse_file_address($data = [])

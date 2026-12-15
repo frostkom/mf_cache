@@ -3,7 +3,7 @@
 Plugin Name: MF Cache
 Plugin URI: https://github.com/frostkom/mf_cache
 Description: Add options to cache pages for better performance
-Version: 4.14.7
+Version: 4.14.8
 Licence: GPLv2 or later
 Author: Martin Fors
 Author URI: https://martinfors.se
